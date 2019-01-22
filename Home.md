@@ -2,7 +2,7 @@
 ***
 
 - [Project Overview](https://github.com/boostcampth/boostcamp3_G/wiki/Project-Overview)
-- [Team Code Convention]()
-- [Version]()
+- [Code Convention](https://github.com/boostcampth/boostcamp3_G/wiki/Code-Convention)
+- [Versions]()
 - 
 
