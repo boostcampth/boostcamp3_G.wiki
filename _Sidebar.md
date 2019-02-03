@@ -9,6 +9,7 @@
 4. [프로젝트 설계](https://github.com/boostcampth/boostcamp3_G/wiki/04.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84)
     - 아키텍처
     - 데이터베이스
+    - 인터페이스
 5. [사용 기술](https://github.com/boostcampth/boostcamp3_G/wiki/05.-%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0)
 6. [주차별 산출물](https://github.com/boostcampth/boostcamp3_G/wiki/06.-%EC%A3%BC%EC%B0%A8%EB%B3%84-%EC%82%B0%EC%B6%9C%EB%AC%BC)
     - 1주차(01.28 ~ 02.03)
@@ -16,7 +17,7 @@
     - 3주차(02.11 ~ 02.17)
     - 4주차(02.18 ~ 02.23)
 7. 위클리 스크럼(회고)
-    - 이예슬
+    - [이예슬](https://github.com/boostcampth/boostcamp3_G/wiki/07.-%EC%9C%84%ED%81%B4%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC(%EC%9D%B4%EC%98%88%EC%8A%AC))
     - [윤영직](https://github.com/boostcampth/boostcamp3_G/wiki/07.-%EC%9C%84%ED%81%B4%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC(%EC%9C%A4%EC%98%81%EC%A7%81))
     - 이대근
 8. [References](https://github.com/boostcampth/boostcamp3_G/wiki/08.-References)
