@@ -20,7 +20,7 @@
     - 데이터베이스
     - 
 
-5. [사용 기술]()
+5. [사용 기술](https://github.com/boostcampth/boostcamp3_G/wiki/05.-%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0)
 
 6. [주차별 산출물]()
 
