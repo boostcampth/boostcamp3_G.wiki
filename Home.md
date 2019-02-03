@@ -24,7 +24,7 @@
 
 6. [주차별 산출물](https://github.com/boostcampth/boostcamp3_G/wiki/06.-%EC%A3%BC%EC%B0%A8%EB%B3%84-%EC%82%B0%EC%B6%9C%EB%AC%BC)
 
-7. [위클리 스크럼]()
+7. [위클리 스크럼](https://github.com/boostcampth/boostcamp3_G/wiki/07.-%EC%9C%84%ED%81%B4%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 8. [References]()
 
