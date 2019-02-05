@@ -30,8 +30,8 @@
     - 4주차(02.18 ~ 02.23)
 
 7. 위클리 스크럼(회고)
-    - [이예슬](https://github.com/boostcampth/boostcamp3_G/wiki/07.-%EC%9C%84%ED%81%B4%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC(%EC%9D%B4%EC%98%88%EC%8A%AC))
     - [윤영직](https://github.com/boostcampth/boostcamp3_G/wiki/07.-%EC%9C%84%ED%81%B4%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC(%EC%9C%A4%EC%98%81%EC%A7%81))
+    - [이예슬](https://github.com/boostcampth/boostcamp3_G/wiki/07.-%EC%9C%84%ED%81%B4%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC(%EC%9D%B4%EC%98%88%EC%8A%AC))
     - [이대근](https://github.com/boostcampth/boostcamp3_G/wiki/07.-%EC%9C%84%ED%81%B4%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC(%EC%9D%B4%EB%8C%80%EA%B7%BC))
 
 8. [References](https://github.com/boostcampth/boostcamp3_G/wiki/08.-References)
