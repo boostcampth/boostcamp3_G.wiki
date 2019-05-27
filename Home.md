@@ -10,14 +10,8 @@
 
 2. [프로젝트 개요](https://github.com/boostcampth/boostcamp3_G/wiki/02.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)
 
-3. [프로젝트 설계](https://github.com/boostcampth/boostcamp3_G/wiki/04.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84)
-    - 아키텍처
-    - 데이터베이스
+3. [사용 기술](https://github.com/boostcampth/boostcamp3_G/wiki/05.-%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0)
 
-4. [사용 기술](https://github.com/boostcampth/boostcamp3_G/wiki/05.-%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0)
-
-5. [스크린샷](https://github.com/boostcampth/boostcamp3_G/wiki/06.-%EC%A3%BC%EC%B0%A8%EB%B3%84-%EC%82%B0%EC%B6%9C%EB%AC%BC)
-
-6. [References](https://github.com/boostcampth/boostcamp3_G/wiki/08.-References)
+4. [스크린샷](https://github.com/boostcampth/boostcamp3_G/wiki/06.-%EC%A3%BC%EC%B0%A8%EB%B3%84-%EC%82%B0%EC%B6%9C%EB%AC%BC)
 
 ***
