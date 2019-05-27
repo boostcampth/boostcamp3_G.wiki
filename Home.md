@@ -12,6 +12,6 @@
 
 3. [사용 기술](https://github.com/boostcampth/boostcamp3_G/wiki/05.-%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0)
 
-4. [스크린샷](https://github.com/boostcampth/boostcamp3_G/wiki/06.-%EC%A3%BC%EC%B0%A8%EB%B3%84-%EC%82%B0%EC%B6%9C%EB%AC%BC)
+4. [스크린샷](https://github.com/boostcampth/boostcamp3_G/wiki/04.-%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7)
 
 ***
