@@ -2,19 +2,8 @@
 
 1. [팀 구성원](https://github.com/boostcampth/boostcamp3_G/wiki/01.-%ED%8C%80-%EA%B5%AC%EC%84%B1%EC%9B%90)
 2. [프로젝트 개요](https://github.com/boostcampth/boostcamp3_G/wiki/02.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)
-3. [프로젝트 기획](https://github.com/boostcampth/boostcamp3_G/wiki/03.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D)
-    - 기능 정의
-    - 플로우 차트
-    - 일정표
-4. [프로젝트 설계](https://github.com/boostcampth/boostcamp3_G/wiki/04.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84)
+3. [프로젝트 설계](https://github.com/boostcampth/boostcamp3_G/wiki/04.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84)
     - 아키텍처
     - 데이터베이스
-    - 데이터 모델
-    - 인터페이스
-5. [사용 기술](https://github.com/boostcampth/boostcamp3_G/wiki/05.-%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0)
-6. [주차별 산출물](https://github.com/boostcampth/boostcamp3_G/wiki/06.-%EC%A3%BC%EC%B0%A8%EB%B3%84-%EC%82%B0%EC%B6%9C%EB%AC%BC)
-    - 1주차(01.28 ~ 02.03)
-    - 2주차(02.04 ~ 02.10)
-    - 3주차(02.11 ~ 02.17)
-    - 4주차(02.18 ~ 02.23)
-7. [References](https://github.com/boostcampth/boostcamp3_G/wiki/08.-References)
+4. [사용 기술](https://github.com/boostcampth/boostcamp3_G/wiki/05.-%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0)
+6. [References](https://github.com/boostcampth/boostcamp3_G/wiki/08.-References)
