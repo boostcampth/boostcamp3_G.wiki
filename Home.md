@@ -1,4 +1,4 @@
-# 정해드림 Wiki(현재 수정중에 있습니다)
+# 정해드림 Wiki
 <img width=300 height=120 src="https://user-images.githubusercontent.com/28249981/52176099-51884f00-27f1-11e9-88c6-07e549e44ba7.png"/>
 
 &nbsp;&nbsp;&nbsp; [부스트캠프 안드로이드 과정 G-Team]
