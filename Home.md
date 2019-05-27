@@ -16,11 +16,7 @@
 
 4. [사용 기술](https://github.com/boostcampth/boostcamp3_G/wiki/05.-%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0)
 
-5. [주차별 산출물](https://github.com/boostcampth/boostcamp3_G/wiki/06.-%EC%A3%BC%EC%B0%A8%EB%B3%84-%EC%82%B0%EC%B6%9C%EB%AC%BC)
-    - 1주차(01.28 ~ 02.03)
-    - 2주차(02.04 ~ 02.10)
-    - 3주차(02.11 ~ 02.17)
-    - 4주차(02.18 ~ 02.23)
+5. [스크린샷](https://github.com/boostcampth/boostcamp3_G/wiki/06.-%EC%A3%BC%EC%B0%A8%EB%B3%84-%EC%82%B0%EC%B6%9C%EB%AC%BC)
 
 6. [References](https://github.com/boostcampth/boostcamp3_G/wiki/08.-References)
 
